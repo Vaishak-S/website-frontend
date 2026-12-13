@@ -112,7 +112,7 @@ ACCESSORIES = [
             "Optional extra": "Black-coated stainless-steel heat shield",
             "Compatibility": "Triumph Daytona 660 (2024–2026)",
         },
-        "warning": "Does not meet emission requirements for street or highway use. For racing tracks and closed courses only.",
+        "warning": None,
         "source_url": "https://slickshop.in/product/akrapovic-racing-line-titanium-exhaust-daytona-660/",
     },
     {"slug": "quickshifter", "name": "Up & Down Quickshifter", "category": "PERFORMANCE", "price": 38500, "visual": None,

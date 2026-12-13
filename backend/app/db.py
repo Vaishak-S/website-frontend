@@ -12,7 +12,7 @@ engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
 
 
 # Bump when the catalogue schema or seed data changes; an older local DB is rebuilt on startup.
-SEED_VERSION = "7-luggage-grips-images"
+SEED_VERSION = "8-no-emissions-warning"
 
 
 def _stored_version(eng) -> "str | None":
