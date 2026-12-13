@@ -76,7 +76,7 @@ export default function Accessories() {
 
       <section className="bg-white sticky top-14 z-20 border-b">
         <div className="mx-auto max-w-7xl px-6 py-3 flex flex-wrap items-center gap-3">
-          <div className="flex gap-2 overflow-x-auto no-scrollbar flex-1">
+          <div className="flex gap-2 overflow-x-auto no-scrollbar w-full sm:w-auto sm:flex-1">
             {[{ name: 'ALL', count: data.accessories.length }, ...data.categories].map((c) => (
               <button key={c.name} onClick={() => setCat(c.name)}
                 className={`whitespace-nowrap px-4 py-2 text-xs font-display font-semibold tracking-wider border ${cat === c.name ? 'bg-coal text-white border-coal' : 'border-black/15 hover:border-coal'}`}>
@@ -84,7 +84,7 @@ export default function Accessories() {
               </button>
             ))}
           </div>
-          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search accessories" className="border border-black/20 px-3 py-2 text-sm w-48" />
+          <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search accessories" className="border border-black/20 px-3 py-2 text-sm flex-1 min-w-0 sm:flex-none sm:w-48" />
           <select value={sort} onChange={(e) => setSort(e.target.value as typeof sort)} className="border border-black/20 px-3 py-2 text-sm">
             <option value="featured">Featured</option>
             <option value="low">Price: low to high</option>

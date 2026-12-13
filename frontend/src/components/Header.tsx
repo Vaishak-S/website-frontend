@@ -61,7 +61,7 @@ export function SiteHeader() {
       {/* main nav */}
       <div className="bg-black text-white">
         <div className="mx-auto max-w-7xl flex items-center h-16 px-6 gap-10">
-          <Link to={MODEL_BASE} aria-label="TRIUNPH home"><Brand /></Link>
+          <Link to={MODEL_BASE} aria-label="TRIUNPH home" className="py-3"><Brand /></Link>
           <nav className="hidden lg:flex gap-7 text-[14px] font-medium uppercase tracking-wide" aria-label="Main navigation">
             {nav.map((n) =>
               n === 'Motorcycles' ? (
@@ -75,7 +75,7 @@ export function SiteHeader() {
               ),
             )}
           </nav>
-          <button className="lg:hidden ml-auto" aria-label="Toggle navigation" onClick={() => setMobile((m) => !m)}>
+          <button className="lg:hidden ml-auto p-2 -mr-2" aria-label="Toggle navigation" onClick={() => setMobile((m) => !m)}>
             <svg viewBox="0 0 24 24" className="h-7 w-7" stroke="currentColor" strokeWidth="2"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
           </button>
         </div>

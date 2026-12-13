@@ -23,13 +23,13 @@ export default function Footer() {
           {Object.entries(COLS).map(([h, links]) => (
             <div key={h}>
               <h3 className="font-display font-semibold uppercase tracking-wider mb-4">{h}</h3>
-              <ul className="space-y-2 text-sm text-white/70">
+              <ul className="lg:space-y-2 text-sm text-white/70">
                 {links.map((l) => (
                   <li key={l}>
                     {l === 'Customize' ? (
-                      <Link to="/configure/daytona-660" className="hover:text-white">{l}</Link>
+                      <Link to="/configure/daytona-660" className="hover:text-white inline-block py-2.5 lg:py-0">{l}</Link>
                     ) : (
-                      <a href="#" className="hover:text-white">{l}</a>
+                      <a href="#" className="hover:text-white inline-block py-2.5 lg:py-0">{l}</a>
                     )}
                   </li>
                 ))}
@@ -49,9 +49,9 @@ export default function Footer() {
         <div className="mt-10 pt-6 border-t border-white/10 flex flex-col md:flex-row md:items-center gap-4 justify-between text-xs text-white/60">
           <div className="flex items-center gap-6">
             <Brand />
-            <a href="#" className="hover:text-white">Contact Us</a>
-            <a href="#" className="hover:text-white">Legal</a>
-            <a href="#" className="hover:text-white">Privacy</a>
+            <a href="#" className="hover:text-white inline-block py-2.5 lg:py-0">Contact Us</a>
+            <a href="#" className="hover:text-white inline-block py-2.5 lg:py-0">Legal</a>
+            <a href="#" className="hover:text-white inline-block py-2.5 lg:py-0">Privacy</a>
           </div>
           <p>© 2026 TRIUNPH Motorcycles</p>
         </div>
