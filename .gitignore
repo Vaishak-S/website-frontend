@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.db
+.pytest_cache/
+.DS_Store
+dist-static/
+.preview/
+# only the logos are needed to build; the rest of images/ is source/reference material (third-party photos, large originals)
+images/*
+!images/logo/
