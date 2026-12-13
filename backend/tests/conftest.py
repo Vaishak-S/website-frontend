@@ -1,2 +1,2 @@
 import os
-os.environ.setdefault("TRIUNPH_DB_URL", "sqlite://")
+os.environ.setdefault("TRIUMPH_DB_URL", "sqlite://")

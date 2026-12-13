@@ -9,7 +9,7 @@ import { Loading } from './InDetail'
 import { media } from '../lib/media'
 
 const STEPS = ['Bike', 'Colour', 'Race Kit & Packs', 'Accessories', 'Bike Summary']
-const STORAGE = 'TRIUNPH-build-v1'
+const STORAGE = 'TRIUMPH-build-v1'
 
 interface Sel {
   colour: string

@@ -6,7 +6,7 @@ from sqlmodel import Session, SQLModel, create_engine, select
 from . import seed_data
 from .models import Accessory, Colour, Motorcycle, Pack
 
-DATABASE_URL = os.getenv("TRIUNPH_DB_URL", "sqlite:///./TRIUNPH.db")
+DATABASE_URL = os.getenv("TRIUMPH_DB_URL", "sqlite:///./TRIUMPH.db")
 
 engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
 

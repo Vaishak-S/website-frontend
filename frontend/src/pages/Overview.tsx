@@ -206,7 +206,7 @@ function RangeCard({ price }: { price?: number }) {
 const NEWS = [
   { tag: 'Motorcycles | 20th Nov 2026', title: 'Daytona 660 Track Edition confirmed for 2027', img: IMG.trackPair },
   { tag: 'Owners | 12th Nov 2026', title: 'Five ways to set up your 660 for a first track day', img: IMG.trackKnee },
-  { tag: 'Experiences | 3rd Nov 2026', title: 'TRIUNPH Night Rides are back this December', img: IMG.nightBridge },
+  { tag: 'Experiences | 3rd Nov 2026', title: 'TRIUMPH Night Rides are back this December', img: IMG.nightBridge },
 ]
 
 function News() {

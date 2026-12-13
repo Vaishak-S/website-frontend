@@ -31,7 +31,7 @@ Naming: `photo-*` = photographs, `still-*` = frames taken from the night film,
 | `accessory-tank-bag` | Product shot: sport tank bag | Accessory card (Luggage), configurator accessory list |
 | `accessory-tail-pack` | Product shot: tail pack | Accessory card (Luggage), configurator accessory list |
 
-Originals are in `TRIUNPH-moto/images/original-*`. Photography and film belong to their owners; private demo use only.
+Originals are in `TRIUMPH-moto/images/original-*`. Photography and film belong to their owners; private demo use only.
 
 Accessories are shown as the item only: give each one a product image (`image` in `backend/app/seed_data.py`).
 Only packs (the Race Kit) carry `fitted_images`, i.e. bike photos with the kit fitted, one per colour.

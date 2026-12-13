@@ -20,7 +20,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="TRIUNPH Motorcycles API", version="1.0.0", lifespan=lifespan)
+app = FastAPI(title="TRIUMPH Motorcycles API", version="1.0.0", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
@@ -154,7 +154,7 @@ def create_enquiry(body: EnquiryIn, session: Session = Depends(get_session)):
     session.add(e)
     session.commit()
     session.refresh(e)
-    return {"id": e.id, "message": "Thanks! A TRIUNPH dealer will contact you shortly."}
+    return {"id": e.id, "message": "Thanks! A TRIUMPH dealer will contact you shortly."}
 
 
 # ---------- serve the built React app (production mode) ----------

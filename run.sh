@@ -33,7 +33,7 @@ fi
 
 cd backend
 echo ""
-echo "  TRIUNPH running at http://localhost:8000   (Ctrl+C to stop)"
+echo "  TRIUMPH running at http://localhost:8000   (Ctrl+C to stop)"
 if [ "$HOST" = "0.0.0.0" ]; then
   LAN_IP="$( (ipconfig getifaddr en0 || ipconfig getifaddr en1 || hostname -I 2>/dev/null | awk '{print $1}') 2>/dev/null | head -n1 )"
   if [ -n "$LAN_IP" ]; then

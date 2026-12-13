@@ -1,4 +1,4 @@
-"""Seed data for the TRIUNPH Motorcycles demo catalogue.
+"""Seed data for the TRIUMPH Motorcycles demo catalogue.
 
 The motorcycle specs and ex-showroom price describe the real Triumph Daytona 660
 (public figures). The Akrapovic exhaust uses the retailer listing at slickshop.in.

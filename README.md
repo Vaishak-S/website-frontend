@@ -1,13 +1,9 @@
-# TRIUNPH Motorcycles: Daytona 660 site and configurator
+# TRIUMPH Motorcycles: Daytona 660 site and configurator
 
 A full-stack portfolio project modelled on the layout and user flow of a premium motorcycle maker's model page,
-under an original fictional brand (**TRIUNPH**). It covers the Daytona 660 overview, specs, accessories catalogue
+under the **TRIUMPH** brand. It covers the Daytona 660 overview, specs, accessories catalogue
 and a 5-step bike configurator. The **Akrapovič Racing Line (Titanium)** full system is offered as an accessory
 and is drawn live on the bike.
-
-> Not affiliated with Triumph Motorcycles Ltd. Model names are used only to describe the motorcycle. Specs are
-> published figures, the Akrapovič price comes from the retailer listing (slickshop.in), and other accessory
-> prices are indicative demo values.
 
 ## Features
 
@@ -30,9 +26,9 @@ Every logo on the site is loaded from `images/logo/` at build time:
 
 | File | Where it appears |
 |---|---|
-| `TRIUNPH-logo-white.png` | Header and footer (dark backgrounds) |
-| `TRIUNPH-logo-black.png` | Any light-background placement (`<Brand dark />`) |
-| `TRIUNPH-favicon.svg` | Browser-tab icon |
+| `kestrel-logo-white.png` | Header and footer (dark backgrounds) |
+| `kestrel-logo-black.png` | Any light-background placement (`<Brand dark />`) |
+| `kestrel-favicon.svg` | Browser-tab icon |
 
 Replace a file and keep its name, then restart `./dev.sh` or rebuild. To use different file names, edit the three imports in
 `frontend/src/lib/brand.ts`. No other code changes are needed. The other files in `images/logo/` (emblems, JPGs) are
@@ -45,7 +41,7 @@ exports for use outside the site.
 - **Tests:** pytest + FastAPI TestClient (in-memory SQLite)
 
 ```
-TRIUNPH-moto/
+TRIUMPH-moto/
 ├── backend/
 │   ├── app/
 │   │   ├── main.py        # routes, validation, SPA serving
@@ -97,7 +93,7 @@ Or use `./run.sh`, which installs anything missing, builds the frontend and star
 cd frontend && npm run build:static   # dist-static/index.html: one self-contained file
 ```
 In this build the API is mocked in the browser (`src/lib/mockApi.ts`), with builds and enquiries kept in
-localStorage. It's handy for sharing a demo. A prebuilt copy is in `demo/TRIUNPH Daytona 660 demo.html`.
+localStorage. It's handy for sharing a demo. A prebuilt copy is in `demo/TRIUMPH Daytona 660 demo.html`.
 
 **Tests**
 ```bash

@@ -81,7 +81,7 @@ export default function RaceKit() {
                   )}
                   <div className="flex-1">
                     <p className="font-semibold leading-tight">{a.name}</p>
-                    <p className="text-xs text-ink/55 mt-0.5">{a.brand !== 'TRIUNPH' ? a.brand : 'Genuine accessory'}{a.part_number && ` · ${a.part_number}`}</p>
+                    <p className="text-xs text-ink/55 mt-0.5">{a.brand !== 'TRIUMPH' ? a.brand : 'Genuine accessory'}{a.part_number && ` · ${a.part_number}`}</p>
                   </div>
                   <p className="text-sm tabular-nums">{inr(a.price)}</p>
                 </li>

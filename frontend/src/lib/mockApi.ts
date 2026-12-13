@@ -8,7 +8,7 @@ import type { Accessory, BuildSelection, Motorcycle, Pack, Quote, QuoteLine } fr
 const CATEGORY_ORDER = ['FEATURED', 'LUGGAGE', 'COMFORT', 'ELECTRICAL', 'PERFORMANCE', 'PROTECTION', 'STYLING', 'SECURITY', 'GARAGE']
 
 const accessories: Accessory[] = seed.accessories.map((a) => ({
-  mrp: null, brand: 'TRIUNPH', part_number: null, featured: false, aftermarket: false, indicative: true,
+  mrp: null, brand: 'TRIUMPH', part_number: null, featured: false, aftermarket: false, indicative: true,
   replaces: null, warning: null, source_url: null, highlights: [],
   image: null, fitted_images: {}, specs: {}, compatibility: null, availability: null, ...a,
 } as Accessory))
@@ -79,24 +79,24 @@ export const mockApi = {
     try {
       const q = quote(sel)
       const code = Math.random().toString(16).slice(2, 8).toUpperCase()
-      const builds = store<BuildSelection & { created_at: string }>('TRIUNPH-demo-builds')
+      const builds = store<BuildSelection & { created_at: string }>('TRIUMPH-demo-builds')
       builds[code] = { ...sel, created_at: new Date().toISOString() }
-      save('TRIUNPH-demo-builds', builds)
+      save('TRIUMPH-demo-builds', builds)
       return delay({ code, ...q })
     } catch (e) { return fail((e as Error).message) }
   },
   getBuild: (code: string) => {
-    const b = store<BuildSelection & { created_at: string }>('TRIUNPH-demo-builds')[code.toUpperCase()]
+    const b = store<BuildSelection & { created_at: string }>('TRIUMPH-demo-builds')[code.toUpperCase()]
     return b ? delay({ code: code.toUpperCase(), created_at: b.created_at, ...quote(b) }) : fail('Build not found')
   },
   enquire: (body: Record<string, string>) => {
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(body.email ?? '')) return fail('Enter a valid email address')
     const digits = (body.phone ?? '').replace(/\D/g, '')
     if (digits.length < 10 || digits.length > 13) return fail('Enter a valid phone number')
-    const list = store<unknown>('TRIUNPH-demo-enquiries')
+    const list = store<unknown>('TRIUMPH-demo-enquiries')
     const id = Object.keys(list).length + 1
     list[id] = { ...body, created_at: new Date().toISOString() }
-    save('TRIUNPH-demo-enquiries', list)
-    return delay({ id, message: 'Thanks! A TRIUNPH dealer will contact you shortly. (Demo mode: saved in this browser.)' })
+    save('TRIUMPH-demo-enquiries', list)
+    return delay({ id, message: 'Thanks! A TRIUMPH dealer will contact you shortly. (Demo mode: saved in this browser.)' })
   },
 }

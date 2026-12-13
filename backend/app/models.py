@@ -37,7 +37,7 @@ class Accessory(SQLModel, table=True):
     category: str = Field(index=True)
     price: int
     mrp: Optional[int] = None
-    brand: str = "TRIUNPH"
+    brand: str = "TRIUMPH"
     part_number: Optional[str] = None
     description: str = ""
     featured: bool = False

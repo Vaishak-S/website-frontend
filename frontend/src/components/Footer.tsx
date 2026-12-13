@@ -5,7 +5,7 @@ const COLS: Record<string, string[]> = {
   Motorcycles: ['Adventure', 'Classic', 'Roadsters', 'Sport', 'Reviews', 'Offers'],
   'Get Started': ['Book Now', 'Check On Road Price', 'Exchange Your Vehicle', 'Finance Offers', 'Customize', 'Find Dealers', 'Enquire Now'],
   'For the Ride': ['Touring Experiences', 'Track Days', 'Epic Rides', 'Latest News', 'Careers'],
-  Owners: ['TRIUNPH App', 'Service & Warranty', 'Your TRIUNPH'],
+  Owners: ['TRIUMPH App', 'Service & Warranty', 'Your TRIUMPH'],
 }
 
 const SOCIAL = [
@@ -53,16 +53,8 @@ export default function Footer() {
             <a href="#" className="hover:text-white inline-block py-2.5 lg:py-0">Legal</a>
             <a href="#" className="hover:text-white inline-block py-2.5 lg:py-0">Privacy</a>
           </div>
-          <p>© 2026 TRIUNPH Motorcycles</p>
+          <p>© 2026 TRIUMPH Motorcycles</p>
         </div>
-        <p className="mt-6 text-[11px] leading-relaxed text-white/45 max-w-4xl">
-          Portfolio project by Vaishak S. TRIUNPH Motorcycles is a fictional brand. This site is not affiliated with,
-          endorsed by or connected to Triumph Motorcycles Ltd. “Daytona” and other model names are trademarks of their
-          respective owners and are used here only to describe the motorcycle being configured. Specifications are
-          published figures; accessory prices other than the Akrapovič system are indicative demo values.
-          Photography and film are the property of their respective owners (including Triumph Motorcycles Ltd) and are
-          used here only in a private, non-commercial demo.
-        </p>
       </div>
     </footer>
   )

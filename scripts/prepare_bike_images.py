@@ -4,7 +4,7 @@ Each bike is scaled by its wheelbase (distance between the two tyre contact patc
 so the rear contact patch and the ground line land on the same pixels. Switching colour or showing
 an accessory-fitted shot therefore never makes the bike jump.
 
-Usage (from TRIUNPH-moto/):  python3 scripts/prepare_bike_images.py
+Usage (from TRIUMPH-moto/):  python3 scripts/prepare_bike_images.py
 Add new fitted shots to JOBS, e.g. ('images/Quickshifter fitted.png', 'configurator-bike-satin-graphite-quickshifter.webp').
 """
 from PIL import Image, ImageDraw

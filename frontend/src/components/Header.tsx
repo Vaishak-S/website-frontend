@@ -61,7 +61,7 @@ export function SiteHeader() {
       {/* main nav */}
       <div className="bg-black text-white">
         <div className="mx-auto max-w-7xl flex items-center h-16 px-6 gap-10">
-          <Link to={MODEL_BASE} aria-label="TRIUNPH home" className="py-3"><Brand /></Link>
+          <Link to={MODEL_BASE} aria-label="TRIUMPH home" className="py-3"><Brand /></Link>
           <nav className="hidden lg:flex gap-7 text-[14px] font-medium uppercase tracking-wide" aria-label="Main navigation">
             {nav.map((n) =>
               n === 'Motorcycles' ? (
