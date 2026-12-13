@@ -1,36 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340" width="360" height="340">
-  <!-- Red triangle (double outline style) -->
+  <!-- Red triangle double outline -->
   <polygon points="180,15 345,325 15,325" fill="none" stroke="#E30613" stroke-width="16" stroke-linejoin="round"/>
   <polygon points="180,40 320,310 40,310" fill="none" stroke="#E30613" stroke-width="8" stroke-linejoin="round"/>
-  
-  <!-- Black chevron / stylized T symbol -->
+  <!-- Black stylized T / chevron -->
   <g fill="#111111">
-    <!-- Top horizontal bar of T -->
     <rect x="95" y="70" width="170" height="28" rx="2"/>
-    
-    <!-- Central vertical stem with pointed base -->
     <path d="M155,90 L205,90 L205,240 L180,290 L155,240 Z"/>
-    
-    <!-- Left side element (angular) -->
-    <path d="M95,98 
-             L130,98 
-             L130,150 
-             L95,195 
-             L60,160 
-             L60,120 
-             L95,98 Z"/>
-    
-    <!-- Right side element -->
-    <path d="M265,98 
-             L230,98 
-             L230,150 
-             L265,195 
-             L300,160 
-             L300,120 
-             L265,98 Z"/>
-             
-    <!-- Inner vertical highlight/cut for depth (using slightly offset) -->
-    <path d="M168,105 L192,105 L192,235 L180,265 L168,235 Z" fill="#111111"/>
+    <path d="M95,98 L130,98 L130,150 L95,195 L60,160 L60,120 L95,98 Z"/>
+    <path d="M265,98 L230,98 L230,150 L265,195 L300,160 L300,120 L265,98 Z"/>
+    <path d="M168,105 L192,105 L192,235 L180,265 L168,235 Z"/>
   </g>
 </svg>
