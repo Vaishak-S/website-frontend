@@ -1,5 +1,5 @@
-import { useState } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { useEffect, useRef, useState } from 'react'
+import { Link, NavLink, useLocation } from 'react-router-dom'
 import Brand from './Brand'
 import { useEnquire } from './EnquireModal'
 
@@ -96,6 +96,13 @@ export function SiteHeader() {
 
 export function ModelNav() {
   const { open } = useEnquire()
+  const tabsRef = useRef<HTMLUListElement>(null)
+  const { pathname } = useLocation()
+  // phones: keep the active tab visible in the scrollable tab row
+  useEffect(() => {
+    const el = tabsRef.current?.querySelector<HTMLElement>('[aria-current="page"]')
+    if (el && tabsRef.current) tabsRef.current.scrollLeft = el.offsetLeft - 16
+  }, [pathname])
   const links = [
     { to: MODEL_BASE, label: 'Overview', end: true },
     { to: `${MODEL_BASE}/in-detail`, label: 'In Detail' },
@@ -127,6 +134,22 @@ export function ModelNav() {
           <button onClick={() => open()} className="btn-red !py-2.5">Enquire Now</button>
         </div>
       </div>
+      {/* phones: the same model tabs as a horizontally scrollable row */}
+      <ul ref={tabsRef} className="md:hidden relative flex justify-between gap-3 overflow-x-auto no-scrollbar px-4 h-12 border-t border-black/10 text-[11px] font-medium uppercase">
+        {links.map((l) => (
+          <li key={l.label} className="shrink-0 h-full">
+            <NavLink
+              to={l.to}
+              end={l.end}
+              className={({ isActive }) =>
+                `h-full flex items-center border-b-[3px] whitespace-nowrap ${isActive ? 'border-brand text-coal' : 'border-transparent text-ink/80'}`
+              }
+            >
+              {l.label.replace('Latest ', '')}
+            </NavLink>
+          </li>
+        ))}
+      </ul>
     </div>
   )
 }

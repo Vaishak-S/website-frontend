@@ -74,7 +74,7 @@ export default function Accessories() {
         </div>
       </section>
 
-      <section className="bg-white sticky top-14 z-20 border-b">
+      <section className="bg-white sticky top-[6.5rem] md:top-14 z-20 border-b">
         <div className="mx-auto max-w-7xl px-6 py-3 flex flex-wrap items-center gap-3">
           <div className="flex gap-2 overflow-x-auto no-scrollbar w-full sm:w-auto sm:flex-1">
             {[{ name: 'ALL', count: data.accessories.length }, ...data.categories].map((c) => (
